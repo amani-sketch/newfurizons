@@ -1,0 +1,49 @@
+#main:has(#registration) {
+  min-height: calc(100vh - 177px);
+}
+#registration {
+  margin-top: 32px;
+
+  .reg-banner {
+    svg {
+      color: rgb(218, 165, 32);
+    }
+  }
+
+  #reg-banner-link {
+    border-radius: 4px;
+    padding: 6px 16px;
+    font-size: 1.2em;
+    background-color: #fb5e5d;
+    color: white;
+    border: 1px solid #b80d0b;
+  }
+
+  .tiers {
+    margin-bottom: 16px;
+
+    .tier {
+      width: 100%;
+
+      .name {
+        text-align: center;
+        font-size: 1.4em;
+        font-weight: bold;
+        text-transform: uppercase;
+        color: #444;
+      }
+
+      .price {
+        text-align: center;
+        font-size: 2.5em;
+        color: goldenrod;
+        font-weight: bold;
+        border-bottom: 1px solid rgb(219, 219, 219);
+      }
+
+      .line-through {
+        opacity: 0.5;
+      }
+    }
+  }
+}

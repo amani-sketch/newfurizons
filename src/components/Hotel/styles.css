@@ -1,0 +1,11 @@
+#main:has(#hotel) {
+  min-height: calc(100vh - 177px);
+}
+#hotel {
+  margin-top: 32px;
+
+  iframe {
+    width: 100%;
+    min-height: 300px;
+  }
+}
